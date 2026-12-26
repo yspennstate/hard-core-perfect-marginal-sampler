@@ -8,4 +8,4 @@ Fix Δ ≥ 3 and a rational activity λ below the uniqueness threshold λ_c(Δ) 
 
 ## Contents
 
-- `main.tex`, `main.pdf`: the paper (11 pages).
+- `main.tex`, [`main.pdf`](main.pdf): the paper (11 pages).
